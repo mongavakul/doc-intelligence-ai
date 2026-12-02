@@ -1,0 +1,6 @@
+Horizon Vendor Comparison Notes (Synthetic Demo)
+================================================
+- Northwind Cloud Enterprise: $1,800/month, 99.95% uptime SLA, 15-min P1 response.
+- Alpine Compute Standard: $1,150/month, 99.5% uptime SLA, 4-hour P1 response.
+- Alpine Compute does not include automated cross-region failover (RPO 4 hours).
+- Recommendation: Select Northwind Cloud for mission-critical compliance workloads.

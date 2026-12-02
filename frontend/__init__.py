@@ -1,0 +1,1 @@
+"""DocuIntelligence Streamlit frontend package."""

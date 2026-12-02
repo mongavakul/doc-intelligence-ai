@@ -1,0 +1,43 @@
+# Python & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Local storage, uploads, SQLite & ChromaDB data (never commit user data)
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/chroma/
+storage/*.db
+storage/*.db-journal
+storage/*.db-wal
+storage/*.db-shm
+storage/*.sqlite*
+
+# Model weights & caches
+*.gguf
+*.bin
+*.safetensors
+.ollama/
+
+# OS & IDE files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+logs/
+*.log
